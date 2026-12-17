@@ -40,10 +40,13 @@ const OffcanvasInfo = ({ isOpen, setIsOpen }: any) => {
                   <i className="bi bi-person-vcard-fill"></i>
                 </span>
                 <a
-                  href="https://maps.app.goo.gl/inYkBrxFHWXKwLa47"
+                  href="https://www.google.com/maps/search/?api=1&query=V+builders%2C+Kundamankadavu+Vattiyoorkavu+Rd%2C+near+Kundamonkadavu+Bridge%2C+Kundamonbhagam%2C+Thiruvananthapuram%2C+Peyad%2C+Keralam+695573"
                   target="_blank"
+                  rel="noopener noreferrer"
                 >
-                  Gautham villa T.C 7/82, Kanjirampara P.O, Kanjirampara Thiruvananthapuram, Kerala 695030.
+                  V builders, Kundamankadavu Vattiyoorkavu Rd, near
+                  Kundamonkadavu Bridge, Kundamonbhagam, Thiruvananthapuram,
+                  Peyad, Keralam 695573
                 </a>
               </li>
             </ul>
