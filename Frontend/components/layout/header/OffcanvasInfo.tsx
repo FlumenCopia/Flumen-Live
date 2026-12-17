@@ -40,7 +40,7 @@ const OffcanvasInfo = ({ isOpen, setIsOpen }: any) => {
                   <i className="bi bi-person-vcard-fill"></i>
                 </span>
                 <a
-                  href="https://www.google.com/maps/search/?api=1&query=V+builders%2C+Kundamankadavu+Vattiyoorkavu+Rd%2C+near+Kundamonkadavu+Bridge%2C+Kundamonbhagam%2C+Thiruvananthapuram%2C+Peyad%2C+Keralam+695573"
+                  href="https://www.google.com/maps/search/?api=1&query=8.50859,77.00325"
                   target="_blank"
                   rel="noopener noreferrer"
                 >

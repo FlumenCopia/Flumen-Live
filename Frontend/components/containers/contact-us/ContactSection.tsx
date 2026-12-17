@@ -51,7 +51,7 @@ const ContactSection = () => {
                 <h3>Location</h3>
                 <p>
                   <a
-                    href="https://www.google.com/maps/search/?api=1&query=V+builders%2C+Kundamankadavu+Vattiyoorkavu+Rd%2C+near+Kundamonkadavu+Bridge%2C+Kundamonbhagam%2C+Thiruvananthapuram%2C+Peyad%2C+Keralam+695573"
+                    href="https://www.google.com/maps/search/?api=1&query=8.50859,77.00325"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -65,16 +65,24 @@ const ContactSection = () => {
           </div>
         </div>
 
-        <div className="mb-5 mx-5 px-5">
+        <div className="mb-5">
           <iframe
-            src="https://maps.google.com/maps?q=V+builders,+Kundamankadavu+Vattiyoorkavu+Rd,+near+Kundamonkadavu+Bridge,+Kundamonbhagam,+Thiruvananthapuram,+Peyad,+Keralam+695573&t=&z=16&ie=UTF8&iwloc=&output=embed"
-            width="100"
-            height="300"
-            style={{ border: "0" }}
+            src="https://maps.google.com/maps?q=8.50859,77.00325&z=16&output=embed"
+            width="100%"
+            height="500"
+            style={{
+              border: 0,
+              width: "100%",
+              height: "clamp(380px, 45vw, 520px)",
+              display: "block",
+              borderRadius: "10px",
+            }}
+            allowFullScreen
             loading="lazy"
-            title="FlumenX Location"
+            referrerPolicy="no-referrer-when-downgrade"
+            title="FlumenX Location - near Kundamonkadavu Bridge, Peyad, Thiruvananthapuram"
           ></iframe>
-      </div>
+        </div>
 
         <div className="row gaper align-items-center section">
           <div className="col-12 col-lg-6 col-xl-6">
